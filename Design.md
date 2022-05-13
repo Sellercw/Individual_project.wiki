@@ -1,1 +1,5 @@
-Design
+# Required Parts
+
+# Hardware
+
+# Code
