@@ -21,7 +21,7 @@ The shield has holes for the pins it is not using so wires can still be connecte
 
 ![image](https://user-images.githubusercontent.com/64754419/168312003-e202086e-c3dd-43b9-8677-e8c994a383fc.png)
 This image shows the pins the shield connects to, the shield utilizes more pins than the touch screen has. When testing sample codes for the touch sceen it was important to change the example programs since most of them were written for touch screens with a shield. Other touch screens work on 5V and is compatable with an UNO, so a shield is not always necessary depending on the touch screen you choose for your project. The ILI9341 TFT was chosen because of its larger display and pin layouts were more acurate to the libraries I was working with. This touch screen is only compatable with a mega since it uses all the 36 digital pins. 
-***
+
 # Code
 
 
