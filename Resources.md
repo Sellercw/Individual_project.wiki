@@ -1,4 +1,4 @@
-Libraries used: 
-UTFT: http://rinkydinkelectronics.com/library.php?id=51
+# Libraries used 
+[UTFT](https://github.com/telamon/utft)
 
-URtouch: http://rinkydinkelectronics.com/library.php?id=92
+[URTouch](https://github.com/f1rmb/URTouch)
